@@ -1,0 +1,6 @@
+{
+  "name": "আত-তাকওয়া ইসলামী সংগঠন | At-Taqwa Islami Organization",
+  "description": "আত-তাকওয়া ইসলামী সংগঠন — আল্লাহর সন্তুষ্টি অর্জনের লক্ষ্যে মানবসেবা, জরুরি রক্তদান, চিকিৎসা ও দুর্যোগ সহায়তায় নিবেদিত অরাজনৈতিক, অলাভজনক ইসলামী সমাজকল্যাণমূলক সংগঠন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1584 @@
+{
+  "settings": {
+    "org_info": {
+      "nameBn": "আত-তাকওয়া ইসলামী সংগঠন",
+      "nameEn": "At-Taqwa Islami Organization",
+      "typeBn": "অরাজনৈতিক, অর্থনৈতিক ও সামাজিক কল্যাণ সংগঠন · স্থাপিত: ২০২৬ ইং",
+      "typeEn": "Non-Political, Economic & Social Welfare Organization · Est. 2026",
+      "primaryObjectiveBn": "আল্লাহর সন্তুষ্টি অর্জনের লক্ষ্যে মানবসেবা করা এবং একটি সুন্দর, মানবিক, নৈতিক ও মাদকমুক্ত সমাজ গঠনে ভূমিকা রাখা।",
+      "primaryObjectiveEn": "Serving humanity for the sake of Allah (SWT) and contributing to a compassionate, ethical, and drug-free society.",
+      "foundingStoryBn": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুরের তরুণ ও প্রবাসী সমাজসেবীদের সম্মিলিত উদ্যোগে ২০২৬ সালে আত-তাকওয়া ইসলামী সংগঠনের যাত্রা শুরু হয়। মানুষের কল্যাণে আমরা—এই মূলমন্ত্রে উজ্জীবিত হয়ে সদস্যদের মাসিক সঞ্চয় ও সহযোগিতায় খাদ্য সহায়তা, জরুরি রক্তদান, চিকিৎসা, ফজর ক্যাম্পেইন এবং সামাজিক অবকাঠামো উন্নয়নমূলক কাজ পরিচালিত হচ্ছে।",
+      "foundingStoryEn": "Established in 2026 by dedicated youth and expatriates of Uttar Kulkuri, Damudya, Shariatpur, At-Taqwa Islami Organization operates on monthly member savings and community solidarity to deliver food relief, emergency blood donation, healthcare aid, Fajr youth campaigns, and local infrastructure repairs.",
+      "visionBn": "ভ্রাতৃত্ব, নৈতিকতা ও পারস্পরিক সহযোগিতার ভিত্তিতে একটি স্বনির্ভর, মানবিক ও মাদকমুক্ত সমাজ বিনির্মাণ।",
+      "visionEn": "Building a self-reliant, compassionate, and drug-free society rooted in brotherhood, ethics, and mutual care.",
+      "missionBn": "পূর্ণ আর্থিক স্বচ্ছতা ও জবাবদিহিতার সাথে দরিদ্র, অসুস্থ ও দুর্যোগকবলিত মানুষের পাশে দাঁড়ানো এবং যুবসমাজকে মানবকল্যাণমূলক কাজে সম্পৃক্ত করা।",
+      "missionEn": "Standing beside the underprivileged, sick, and disaster-affected with complete financial transparency while engaging youth in constructive welfare work."
+    },
+    "homepage_config": {
+      "heroBadgeBn": "বিসমিল্লাহির রাহমানির রাহিম · উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "heroBadgeEn": "Bismillahir Rahmanir Rahim · Uttar Kulkuri, Damudya, Shariatpur",
+      "heroTitleBn": "মানুষের কল্যাণে নিবেদিত, আল্লাহর সন্তুষ্টি অর্জনে প্রতিশ্রুতিবদ্ধ।",
+      "heroTitleEn": "In Service of Humanity, Seeking the Pleasure of Allah",
+      "heroSubtitleBn": "আত-তাকওয়া ইসলামী সংগঠন একটি অরাজনৈতিক, অর্থনৈতিক ও সামাজিক কল্যাণমূলক সংগঠন। খাদ্য সহায়তা, জরুরি রক্তদান, চিকিৎসা, ফজর ক্যাম্পেইন ও সামাজিক উন্নয়নে আমরা ঐক্যবদ্ধভাবে কাজ করছি।",
+      "heroSubtitleEn": "At-Taqwa Islami Organization is a non-political social welfare initiative in Uttar Kulkuri, Damudya, Shariatpur dedicated to food relief, emergency blood donation, healthcare, Fajr campaigns, and community development.",
+      "heroImageUrl": "/assets/aistudio/tran_b69564ee.jpg",
+      "logoUrl": "/assets/aistudio/at_takwa_logo_d2310c07.jpg",
+      "coverBannerUrl": "/assets/aistudio/at_takway_islami_songothon_e417c312.jpg",
+      "showBloodBanner": true,
+      "showTransparencyPreview": true,
+      "showAnnouncements": true
+    },
+    "contact_info": {
+      "bkashNumber": "01742287330",
+      "bkashDisplayBn": "০১৭৪২২৮৭৩৩০",
+      "bkashHolderName": "",
+      "emergencyPhone": "01516500274",
+      "secondaryPhone": "01881266498",
+      "tertiaryPhone": "01873942012",
+      "contactPhones": [
+        "01516500274",
+        "01881266498",
+        "01873942012",
+        "01681789311"
+      ],
+      "bloodCoordinatorName": "",
+      "email": "contact@attaqwa-welfare.org",
+      "addressBn": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর, বাংলাদেশ।",
+      "addressEn": "Uttar Kulkuri, Damudya, Shariatpur, Bangladesh.",
+      "facebookUrl": "https://www.facebook.com",
+      "youtubeUrl": "",
+      "whatsappNumber": "01516500274",
+      "mapEmbedQuery": "Uttar Kulkuri, Damudya, Shariatpur, Bangladesh"
+    },
+    "seed_v2_real_media": {
+      "updatedAt": "2026-12-11T03:32:17.462Z"
+    },
+    "seed_v3_contact_privacy": {
+      "updatedAt": "2026-12-11T03:49:36.372Z"
+    },
+    "seed_v4_committee_structure": {
+      "updatedAt": "2026-12-11T04:26:58.995Z"
+    },
+    "seed_v5_remove_student_aid": {
+      "updatedAt": "2026-12-11T04:33:38.240Z"
+    },
+    "seed_v6_verified_roles_and_donations": {
+      "updatedAt": "2026-12-11T04:58:44.919Z"
+    }
+  },
+  "announcements": [
+    {
+      "id": 1,
+      "titleBn": "জরুরি রক্তের প্রয়োজনে ২৪/৭ রক্তদান সেবা চালু রয়েছে",
+      "titleEn": "24/7 Emergency Blood Support Active",
+      "bodyBn": "যে কোনো জরুরি প্রয়োজনে আমাদের রক্তদাতা ডিরেক্টরি থেকে রক্তের গ্রুপ অনুযায়ী যোগাযোগ করুন অথবা ০১৫১৬৫০০২৭৪, ০১৮৮১২৬৬৪৯৮, ০১৮৭৩৯৪২০১২ বা ০১৬৮১৭৮৯৩১১ নম্বরে কল করুন। রক্তদানের পূর্বে অবশ্যই চিকিৎসকের পরামর্শ গ্রহণ করুন।",
+      "bodyEn": "For urgent blood needs, search our verified Blood Donor Directory or call 01516500274, 01881266498, 01873942012, or 01681789311. Medical screening is always required prior to transfusion.",
+      "priority": "urgent",
+      "publishedAt": "2026-12-01",
+      "isPublished": true,
+      "createdAt": "2026-12-11T03:16:38.069Z"
+    },
+    {
+      "id": 2,
+      "titleBn": "মাসিক সদস্য সঞ্চয় ও অনুদান বিকাশে প্রেরণের নির্দেশনা",
+      "titleEn": "Monthly Member Savings & bKash Contribution Notice",
+      "bodyBn": "সকল সম্মানিত সদস্য ও শুভাকাঙ্ক্ষীদের প্রতি মাসের ১০ তারিখের মধ্যে নির্ধারিত মাসিক সঞ্চয় ও অনুদান সংগঠনের বিকাশ নম্বর ০১৭৪২২৮৭৩৩০-এ প্রেরণ করে রেফারেন্সে নিজ নাম উল্লেখ করার জন্য অনুরোধ করা যাচ্ছে।",
+      "bodyEn": "Members and well-wishers are kindly requested to send monthly savings and donations by the 10th of each month via the organization bKash number (01742287330) mentioning their name in reference.",
+      "priority": "normal",
+      "publishedAt": "2026-11-20",
+      "isPublished": true,
+      "createdAt": "2026-12-11T03:16:38.069Z"
+    },
+    {
+      "id": 3,
+      "titleBn": "শীতবস্ত্র ও খাদ্য সহায়তা কর্মসূচির জন্য স্বেচ্ছাসেবক আহ্বান",
+      "titleEn": "Call for Volunteers: Upcoming Winter Relief Drive",
+      "bodyBn": "আসন্ন শীত মৌসুমে অসহায় মানুষদের মাঝে কম্বল ও খাদ্য সহায়তা পৌঁছে দিতে আগ্রহী তরুণদের স্বেচ্ছাসেবক হিসেবে যুক্ত হওয়ার আহ্বান জানানো হচ্ছে।",
+      "bodyEn": "We invite compassionate youth volunteers to join our upcoming winter blanket and food assistance distribution.",
+      "priority": "normal",
+      "publishedAt": "2026-11-10",
+      "isPublished": true,
+      "createdAt": "2026-12-11T03:16:38.069Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": 5,
+      "titleBn": "বাচ্চাদের ৪০ দিনব্যাপী ফজর ক্যাম্পেইন ও মসজিদমুখী উদ্যোগ",
+      "titleEn": "40-Day Children’s Fajr Prayer & Mosque Engagement Campaign",
+      "slug": "children-fajr-campaign-2026",
+      "category": "Islamic Awareness",
+      "summaryBn": "উত্তর কুলকুড়ি নয়াকান্দির প্রবাসী ও যুবসমাজের উদ্যোগে ৫ থেকে ১৪ বছর বয়সী শিশু-কিশোরদের মসজিদমুখী করতে ৪০ দিনব্যাপী ফজর ক্যাম্পেইন।",
+      "descriptionBn": "আত-তাকওয়া ইসলামী সংগঠনের আয়োজনে এবং উত্তর কুলকুড়ি নয়াকান্দির প্রবাসী ও যুবসমাজের সার্বিক সহযোগিতায় ৫ থেকে ১৪ বছর বয়সী ছোট বাচ্চাদের নিয়মিত ফজরের নামাজে উৎসাহিত করতে ৪০ দিনব্যাপী ফজর ক্যাম্পেইন পরিচালিত হচ্ছে। সময়কাল: ২০/১১/২০২৬ থেকে ৩০/১২/২০২৬ পর্যন্ত এবং পুরস্কার বিতরণী: ০১/০১/২০২৭ ইনশাআল্লাহ।",
+      "summaryEn": "A 40-day Fajr prayer campaign for children aged 5–14 organized by At-Taqwa Islami Organization with local youth and expatriates to nurture mosque attendance and moral character.",
+      "descriptionEn": "Organized by At-Taqwa Islami Organization in partnership with local youth and expatriates of Uttar Kulkuri Nayakandi, this 40-day Fajr Campaign (20/11/2026 to 30/12/2026, prize ceremony 01/01/2027 InshaAllah) encourages children aged 5 to 14 to pray Fajr in congregation and build lifelong spiritual discipline.",
+      "activityDate": "2026-11-20",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "videoUrl": null,
+      "isFeatured": true,
+      "isPublished": true,
+      "createdByAdminId": null,
+      "createdAt": "2026-12-11T03:32:16.084Z",
+      "updatedAt": "2026-12-11T03:32:16.084Z",
+      "media": [
+        {
+          "id": 5,
+          "activityId": 5,
+          "mediaType": "image",
+          "url": "/assets/aistudio/Fajor_campaing_8ac6292f.jpg",
+          "captionBn": "মসজিদ প্রাঙ্গণে ফজর ক্যাম্পেইনে অংশগ্রহণকারী শিশু-কিশোর ও আয়োজকবৃন্দ",
+          "captionEn": "Participating children and organizers gathered outside the mosque for the Fajr Campaign",
+          "sortOrder": 1,
+          "createdAt": "2026-12-11T03:32:16.218Z"
+        },
+        {
+          "id": 6,
+          "activityId": 5,
+          "mediaType": "image",
+          "url": "/assets/aistudio/fojor_campaing_image_a9a87df1.jpg",
+          "captionBn": "বাচ্চাদের ফজর ক্যাম্পেইনের অফিশিয়াল প্রচারপত্র (২০/১১/২৬ – ৩০/১২/২৬)",
+          "captionEn": "Official poster of the 40-day Children’s Fajr Campaign",
+          "sortOrder": 2,
+          "createdAt": "2026-12-11T03:32:16.218Z"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titleBn": "স্বেচ্ছায় রক্তদান কর্মসূচি ও আমাদের রক্তযোদ্ধাদের অবদান",
+      "titleEn": "Voluntary Blood Donation Drive & Our Active Blood Donors",
+      "slug": "voluntary-blood-donation-heroes-2026",
+      "category": "Blood Donation",
+      "summaryBn": "মুমূর্ষু রোগীদের জীবন বাঁচাতে সংগঠনের সদস্যরা নিয়মিত হাসপাতাল ও ডায়াগনস্টিক সেন্টারে গিয়ে স্বেচ্ছায় রক্তদান করে আসছেন।",
+      "descriptionBn": "আত-তাকওয়া ইসলামী সংগঠনের রক্তদান সেলের সদস্য ইব্রাহীম বেপারী, কাসেম বেপারী, মিনহাজ বেপারী ও শাহজালাল বেপারীসহ আমাদের নিবন্ধিত রক্তদাতারা ডামুড্যা ও শরীয়তপুরের বিভিন্ন হাসপাতালে জরুরি প্রয়োজনে স্বেচ্ছায় রক্তদান করে মানবিক দৃষ্টান্ত স্থাপন করেছেন।",
+      "summaryEn": "Dedicated members of At-Taqwa Islami Organization regularly donate blood at local clinics and hospitals to save patients in critical emergencies.",
+      "descriptionEn": "Members of our blood coordination cell—including Ibrahim Bepari, Kashem Bepari, Minhaz Bepari, and Shahjalal Bepari—have actively donated blood in emergency hospital cases across Damudya and Shariatpur.",
+      "activityDate": "2026-10-15",
+      "location": "ডামুড্যা, শরীয়তপুর",
+      "videoUrl": null,
+      "isFeatured": true,
+      "isPublished": true,
+      "createdByAdminId": null,
+      "createdAt": "2026-12-11T03:32:16.878Z",
+      "updatedAt": "2026-12-11T03:32:16.878Z",
+      "media": [
+        {
+          "id": 9,
+          "activityId": 7,
+          "mediaType": "image",
+          "url": "/assets/aistudio/shahajalal.blood_639bd01e.jpg",
+          "captionBn": "স্বেচ্ছায় রক্তদান শেষে শাহজালাল বেপারী",
+          "captionEn": "Shahjalal Bepari after donating blood",
+          "sortOrder": 1,
+          "createdAt": "2026-12-11T03:32:17.009Z"
+        },
+        {
+          "id": 10,
+          "activityId": 7,
+          "mediaType": "image",
+          "url": "/assets/aistudio/ibrahim.blood_8a26a53d.jpg",
+          "captionBn": "জরুরি রোগীর জন্য রক্তদানরত ইব্রাহীম বেপারী",
+          "captionEn": "Ibrahim Bepari donating blood for an emergency patient",
+          "sortOrder": 2,
+          "createdAt": "2026-12-11T03:32:17.009Z"
+        },
+        {
+          "id": 11,
+          "activityId": 7,
+          "mediaType": "image",
+          "url": "/assets/aistudio/kashem.blood_4d814277.jpg",
+          "captionBn": "রক্তদানরত কাসেম বেপারী",
+          "captionEn": "Kashem Bepari during voluntary blood donation",
+          "sortOrder": 3,
+          "createdAt": "2026-12-11T03:32:17.009Z"
+        },
+        {
+          "id": 12,
+          "activityId": 7,
+          "mediaType": "image",
+          "url": "/assets/aistudio/minhaz.blood_479643c3.jpg",
+          "captionBn": "রক্তদানরত মিনহাজ বেপারী",
+          "captionEn": "Minhaz Bepari donating blood",
+          "sortOrder": 4,
+          "createdAt": "2026-12-11T03:32:17.009Z"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titleBn": "স্বেচ্ছাশ্রমে গ্রামীণ রাস্তা ও সামাজিক স্থাপনা ঢালাই ও সংস্কার কাজ",
+      "titleEn": "Volunteer Community Pathway & Mosque Shed Concrete Construction",
+      "slug": "community-road-and-shed-construction-2026",
+      "category": "Community Development",
+      "summaryBn": "সংগঠনের যুব সদস্যদের স্বেচ্ছাশ্রমে এলাকার চলাচলের রাস্তা ও সামাজিক স্থাপনার মেঝে ইট-সিমেন্ট দিয়ে ঢালাই ও সংস্কার করা হয়েছে।",
+      "descriptionBn": "উত্তর কুলকুড়ি এলাকার মানুষের চলাচলের সুবিধার্থে ও কাদামুক্ত পরিবেশ নিশ্চিত করতে আত-তাকওয়া ইসলামী সংগঠনের তরুণ সদস্যরা নিজ হাতে ইট-খোয়া, বালু ও সিমেন্ট মিশিয়ে রাস্তা এবং সামাজিক শেডের মেঝে ঢালাইয়ের কাজ সম্পন্ন করেছেন।",
+      "summaryEn": "Youth volunteers came together with manual labor to mix concrete and pave community pathways and shared shelter floors for safer public access.",
+      "descriptionEn": "To improve daily accessibility for local residents, young volunteers of At-Taqwa Islami Organization worked together to lay brick aggregate and concrete paving across local pathways and community shelter grounds.",
+      "activityDate": "2026-10-05",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "videoUrl": "/assets/aistudio/at_takwa_video_74dd2017.mp4",
+      "isFeatured": true,
+      "isPublished": true,
+      "createdByAdminId": null,
+      "createdAt": "2026-12-11T03:32:17.263Z",
+      "updatedAt": "2026-12-11T03:32:17.263Z",
+      "media": [
+        {
+          "id": 13,
+          "activityId": 8,
+          "mediaType": "video",
+          "url": "/assets/aistudio/at_takwa_video_74dd2017.mp4",
+          "captionBn": "স্বেচ্ছাসেবকদের স্বেচ্ছাশ্রমে রাস্তা ও মেঝে ঢালাই কাজের সম্পূর্ণ ভিডিও",
+          "captionEn": "Video documentation of community concrete paving and repair work",
+          "sortOrder": 1,
+          "createdAt": "2026-12-11T03:32:17.394Z"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titleBn": "বৃষ্টি ও দুর্যোগে অসহায় পরিবারের মাঝে খাদ্য ও ত্রাণ সামগ্রী বিতরণ",
+      "titleEn": "Humanitarian Food & Relief Distribution in Rain and Hardship",
+      "slug": "food-and-monsoon-relief-distribution-2026",
+      "category": "Food Distribution",
+      "summaryBn": "বৃষ্টি উপেক্ষা করে সংগঠনের স্বেচ্ছাসেবক সদস্যরা এলাকার অসহায় ও নিম্নআয়ের পরিবারের ঘরে ঘরে খাদ্য ও ত্রাণ সামগ্রী পৌঁছে দিয়েছেন।",
+      "descriptionBn": "আত-তাকওয়া ইসলামী সংগঠনের নিবেদিতপ্রাণ সদস্যরা নিজস্ব অর্থায়ন ও তহবিল থেকে নিত্যপ্রয়োজনীয় চাল, ডাল ও খাদ্য সামগ্রী প্যাকেটজাত করে প্রবল বৃষ্টি উপেক্ষা করে এলাকার অসহায় পরিবারের বাড়ি বাড়ি গিয়ে পৌঁছে দিয়েছেন। মানবতার সেবায় এবং আল্লাহর সন্তুষ্টি অর্জনে আমাদের এই কার্যক্রম অব্যাহত রয়েছে।",
+      "summaryEn": "Volunteers packed essential food sacks and braved heavy rain to deliver relief directly to vulnerable households across the community.",
+      "descriptionEn": "Members of At-Taqwa Islami Organization prepared staple food relief packages from member contributions and delivered them door-to-door even through heavy monsoon rain to ensure families in need were supported with dignity.",
+      "activityDate": "2026-09-12",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "videoUrl": null,
+      "isFeatured": true,
+      "isPublished": true,
+      "createdByAdminId": null,
+      "createdAt": "2026-12-11T03:32:16.479Z",
+      "updatedAt": "2026-12-11T03:32:16.479Z",
+      "media": [
+        {
+          "id": 7,
+          "activityId": 6,
+          "mediaType": "image",
+          "url": "/assets/aistudio/tran_b69564ee.jpg",
+          "captionBn": "বিতরণের জন্য প্রস্তুতকৃত খাদ্য ও ত্রাণ প্যাকেটসহ সংগঠনের স্বেচ্ছাসেবকবৃন্দ",
+          "captionEn": "At-Taqwa volunteers standing behind prepared food relief packages inside the mosque",
+          "sortOrder": 1,
+          "createdAt": "2026-12-11T03:32:16.611Z"
+        },
+        {
+          "id": 8,
+          "activityId": 6,
+          "mediaType": "image",
+          "url": "/assets/aistudio/WhatsApp_Image_2026-12-11_at_9.26.29_AM_417ee7b6.jpeg",
+          "captionBn": "বৃষ্টির মধ্যেও ঘরে ঘরে ত্রাণ পৌঁছে দিচ্ছেন সংগঠনের সদস্যরা",
+          "captionEn": "Volunteers delivering relief bags door-to-door during monsoon rain",
+          "sortOrder": 2,
+          "createdAt": "2026-12-11T03:32:16.611Z"
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": 33,
+      "name": "আল-আমিন বেপারী",
+      "designation": "সভাপতি",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 7,
+      "name": "আব্দুর রহমান বেপারী (শিমুল)",
+      "designation": "ক্যাশিয়ার",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 14,
+      "name": "ইব্রাহীম বেপারী",
+      "designation": "হিসাবরক্ষক ও প্রযুক্তি বিষয়ক দায়িত্বপ্রাপ্ত",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 18,
+      "name": "শাহজালাল বেপারী",
+      "designation": "কার্যক্রম সমন্বয়কারী",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 4,
+      "name": "জুয়েল বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 21,
+      "name": "নাঈম বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 11,
+      "name": "কাসেম বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 15,
+      "name": "আরিফ বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 5,
+      "name": "মিরাজ বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 19,
+      "name": "আফজাল বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 2,
+      "name": "সাইদুল সরদার",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 1,
+      "name": "সাইদুল শিকদার",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 24,
+      "name": "সিয়াম বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 8,
+      "name": "আব্দুল্লাহ বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 12,
+      "name": "মিনার বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 23,
+      "name": "শাকিল বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 3,
+      "name": "রায়হান আকন",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 6,
+      "name": "রাকিব তালুকদার",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 9,
+      "name": "সোহান মাদবর",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 10,
+      "name": "উজ্জ্বল শিকদার",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 13,
+      "name": "মোঃ আয়াত ইসলাম বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 16,
+      "name": "শান্ত বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 17,
+      "name": "রাজিব বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 20,
+      "name": "মান্নান বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 22,
+      "name": "নবিন বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 25,
+      "name": "আলী হোসেন বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 26,
+      "name": "রিয়াদ সৈয়াল",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 27,
+      "name": "মিহাদ সৈয়াল",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 28,
+      "name": "মো: চঞ্চল রহমান মৃধ্যা",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 29,
+      "name": "মোঃ হেলাল মাদবর",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 30,
+      "name": "শাওন বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 31,
+      "name": "শওকত বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 32,
+      "name": "ইয়ামিন বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 34,
+      "name": "রিয়াজ বয়াতি",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 35,
+      "name": "বাবুল মাদবর",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 36,
+      "name": "সুজন সরদার",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 37,
+      "name": "মো: এমদাত মিয়া",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 38,
+      "name": "নাজির আখন",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 39,
+      "name": "সুমন বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 40,
+      "name": "ইসমাইল বেপারী",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 41,
+      "name": "সবুজ সিকদার",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 42,
+      "name": "তুষার ছৈয়াল",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 43,
+      "name": "ইয়ামিন সিকদার",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 44,
+      "name": "মোঃ রাশেদ মাদবর",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 45,
+      "name": "সিয়াম ইসলাম জিহাদ",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 46,
+      "name": "রাশেদ সরদার",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    },
+    {
+      "id": 47,
+      "name": "আব্দুল্লাহ ইয়ামিন",
+      "designation": "",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "bio": null,
+      "photoUrl": null,
+      "phone": null
+    }
+  ],
+  "donors": [
+    {
+      "id": 1,
+      "name": "জুয়েল বেপারী",
+      "bloodGroup": "O+",
+      "phone": "01681789311",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 2,
+      "name": "আব্দুর রহমান বেপারী (শিমুল)",
+      "bloodGroup": "A+",
+      "phone": "01742287330",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 3,
+      "name": "কাসেম বেপারী",
+      "bloodGroup": "O+",
+      "phone": "01790066826",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": "/assets/aistudio/kashem.blood_4d814277.jpg",
+      "lastDonationDate": null,
+      "donationCount": 2
+    },
+    {
+      "id": 4,
+      "name": "রাকিব বেপারী",
+      "bloodGroup": "O+",
+      "phone": "01328257332",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 5,
+      "name": "ইব্রাহীম বেপারী",
+      "bloodGroup": "O+",
+      "phone": "01516500274",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": "/assets/aistudio/ibrahim.blood_8a26a53d.jpg",
+      "lastDonationDate": null,
+      "donationCount": 1
+    },
+    {
+      "id": 6,
+      "name": "শাহজালাল বেপারী",
+      "bloodGroup": "B+",
+      "phone": "01881266498",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": "/assets/aistudio/shahajalal.blood_639bd01e.jpg",
+      "lastDonationDate": null,
+      "donationCount": 2
+    },
+    {
+      "id": 7,
+      "name": "মান্নান বেপারী",
+      "bloodGroup": "B+",
+      "phone": "01938357408",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 8,
+      "name": "নাঈম বেপারী",
+      "bloodGroup": "O+",
+      "phone": "01639697000",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 9,
+      "name": "আল-আমিন বেপারী",
+      "bloodGroup": "A+",
+      "phone": "01873942012",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 10,
+      "name": "বাহাদি মাতবর",
+      "bloodGroup": "O+",
+      "phone": "01306-916161",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 11,
+      "name": "লিখন",
+      "bloodGroup": "B+",
+      "phone": "01780441486",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 12,
+      "name": "কাউসার বেপারী",
+      "bloodGroup": "O+",
+      "phone": "01731663191",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    },
+    {
+      "id": 13,
+      "name": "মিনহাজ বেপারী",
+      "bloodGroup": "A+",
+      "phone": "01762518485",
+      "location": "উত্তর কুলকুড়ি, ডামুড্যা, শরীয়তপুর",
+      "photoUrl": "/assets/aistudio/minhaz.blood_479643c3.jpg",
+      "lastDonationDate": null,
+      "donationCount": 5
+    },
+    {
+      "id": 15,
+      "name": "আব্দুল্লাহ",
+      "bloodGroup": "A+",
+      "phone": "01835371391",
+      "location": "মহাখালী ঢাকা",
+      "photoUrl": "/uploads/1796967509118-1f8d77f2d649.jpg",
+      "lastDonationDate": "2026-11-24",
+      "donationCount": 0
+    },
+    {
+      "id": 16,
+      "name": "sajib kahn",
+      "bloodGroup": "O+",
+      "phone": "01770154077",
+      "location": "Rampura Dhaka",
+      "photoUrl": null,
+      "lastDonationDate": null,
+      "donationCount": 0
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "type": "income",
+      "category": "Member Monthly Savings",
+      "amount": 41800,
+      "transactionDate": "2026-11-30",
+      "descriptionBn": "সদস্যদের মাসিক নির্ধারিত সঞ্চয় তহবিল জমা (জানুয়ারি–ডিসেম্বর রেকর্ড অনুযায়ী সমন্বিত প্রারম্ভিক হিসাব)",
+      "descriptionEn": "Consolidated member monthly savings fund collection (Jan–Dec recorded baseline)",
+      "contributorLabel": "সংগঠনের ৪৭ জন নিবন্ধিত সদস্য",
+      "receiptUrl": null
+    },
+    {
+      "id": 5,
+      "type": "expense",
+      "category": "Blood Donation Campaign",
+      "amount": 500,
+      "transactionDate": "2026-09-18",
+      "descriptionBn": "স্বেচ্ছায় রক্তদান ক্যাম্পেইন, রক্তের গ্রুপ নির্ণয় ও সচেতনতা সামগ্রী (নমুনা বিবরণ)",
+      "descriptionEn": "Voluntary blood grouping camp and awareness campaign expenses (initial record)",
+      "contributorLabel": null,
+      "receiptUrl": null
+    },
+    {
+      "id": 4,
+      "type": "expense",
+      "category": "Other Humanitarian Activities",
+      "amount": 5500,
+      "transactionDate": "2026-08-05",
+      "descriptionBn": "সামাজিক অবকাঠামো সংস্কার (রাস্তা ঢালাই) ও ফজর ক্যাম্পেইন সহায়তা",
+      "descriptionEn": "Community infrastructure repair (pathway paving) and Fajr campaign support",
+      "contributorLabel": null,
+      "receiptUrl": null
+    },
+    {
+      "id": 3,
+      "type": "expense",
+      "category": "Medical Assistance",
+      "amount": 5500,
+      "transactionDate": "2026-06-20",
+      "descriptionBn": "অসহায় ও অসুস্থ রোগীদের জরুরি চিকিৎসা ও ওষুধ সহায়তা প্রদান (নমুনা বিবরণ)",
+      "descriptionEn": "Emergency medical and medicine support for underprivileged patients (initial record)",
+      "contributorLabel": null,
+      "receiptUrl": null
+    },
+    {
+      "id": 2,
+      "type": "expense",
+      "category": "Food Assistance",
+      "amount": 8500,
+      "transactionDate": "2026-04-12",
+      "descriptionBn": "দরিদ্র ও অসহায় পরিবারের মাঝে নিত্যপ্রয়োজনীয় খাদ্য সামগ্রী বিতরণ কর্মসূচি (নমুনা বিবরণ)",
+      "descriptionEn": "Essential food package distribution for underprivileged families (initial record)",
+      "contributorLabel": null,
+      "receiptUrl": null
+    }
+  ],
+  "memberLedger": [
+    {
+      "id": 33,
+      "name": "আল-আমিন বেপারী",
+      "designation": "সভাপতি",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100,
+        "12": 100
+      },
+      "total": 1200
+    },
+    {
+      "id": 7,
+      "name": "আব্দুর রহমান বেপারী (শিমুল)",
+      "designation": "ক্যাশিয়ার",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200,
+        "10": 200
+      },
+      "total": 2000
+    },
+    {
+      "id": 14,
+      "name": "ইব্রাহীম বেপারী",
+      "designation": "হিসাবরক্ষক ও প্রযুক্তি বিষয়ক দায়িত্বপ্রাপ্ত",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100
+      },
+      "total": 1100
+    },
+    {
+      "id": 18,
+      "name": "শাহজালাল বেপারী",
+      "designation": "কার্যক্রম সমন্বয়কারী",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200,
+        "10": 200
+      },
+      "total": 2000
+    },
+    {
+      "id": 4,
+      "name": "জুয়েল বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200,
+        "10": 200,
+        "11": 200,
+        "12": 200
+      },
+      "total": 2400
+    },
+    {
+      "id": 21,
+      "name": "নাঈম বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 100,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 11,
+      "name": "কাসেম বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100
+      },
+      "total": 1100
+    },
+    {
+      "id": 15,
+      "name": "আরিফ বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 300,
+      "months": {
+        "1": 0
+      },
+      "total": 0
+    },
+    {
+      "id": 5,
+      "name": "মিরাজ বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 300,
+      "months": {
+        "1": 300,
+        "2": 300,
+        "3": 300
+      },
+      "total": 900
+    },
+    {
+      "id": 19,
+      "name": "আফজাল বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200,
+        "10": 200
+      },
+      "total": 2000
+    },
+    {
+      "id": 2,
+      "name": "সাইদুল সরদার",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200
+      },
+      "total": 1200
+    },
+    {
+      "id": 1,
+      "name": "সাইদুল শিকদার",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 250,
+      "months": {
+        "1": 250,
+        "2": 250,
+        "3": 250,
+        "4": 250,
+        "5": 250,
+        "6": 250
+      },
+      "total": 1500
+    },
+    {
+      "id": 24,
+      "name": "সিয়াম বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 200,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 8,
+      "name": "আব্দুল্লাহ বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 250,
+      "months": {
+        "1": 250,
+        "2": 250,
+        "3": 250,
+        "4": 250,
+        "5": 250,
+        "6": 250,
+        "7": 250,
+        "8": 250,
+        "9": 250,
+        "10": 250,
+        "11": 250,
+        "12": 250
+      },
+      "total": 3000
+    },
+    {
+      "id": 12,
+      "name": "মিনার বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 0,
+      "months": {
+        "1": 500,
+        "2": 500
+      },
+      "total": 1000
+    },
+    {
+      "id": 23,
+      "name": "শাকিল বেপারী",
+      "designation": "সক্রিয় ও উপদেষ্টা সদস্য",
+      "monthlyPledge": 200,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 3,
+      "name": "রায়হান আকন",
+      "designation": "",
+      "monthlyPledge": 250,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 6,
+      "name": "রাকিব তালুকদার",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200
+      },
+      "total": 1000
+    },
+    {
+      "id": 9,
+      "name": "সোহান মাদবর",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100,
+        "12": 100
+      },
+      "total": 1200
+    },
+    {
+      "id": 10,
+      "name": "উজ্জ্বল শিকদার",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 13,
+      "name": "মোঃ আয়াত ইসলাম বেপারী",
+      "designation": "",
+      "monthlyPledge": 250,
+      "months": {
+        "1": 250,
+        "2": 250
+      },
+      "total": 500
+    },
+    {
+      "id": 16,
+      "name": "শান্ত বেপারী",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200,
+        "10": 200,
+        "11": 200,
+        "12": 200
+      },
+      "total": 2400
+    },
+    {
+      "id": 17,
+      "name": "রাজিব বেপারী",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100
+      },
+      "total": 500
+    },
+    {
+      "id": 20,
+      "name": "মান্নান বেপারী",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200
+      },
+      "total": 1000
+    },
+    {
+      "id": 22,
+      "name": "নবিন বেপারী",
+      "designation": "",
+      "monthlyPledge": 0,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 25,
+      "name": "আলী হোসেন বেপারী",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200,
+        "10": 200
+      },
+      "total": 2000
+    },
+    {
+      "id": 26,
+      "name": "রিয়াদ সৈয়াল",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100
+      },
+      "total": 500
+    },
+    {
+      "id": 27,
+      "name": "মিহাদ সৈয়াল",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 28,
+      "name": "মো: চঞ্চল রহমান মৃধ্যা",
+      "designation": "",
+      "monthlyPledge": 250,
+      "months": {
+        "1": 250,
+        "2": 250,
+        "3": 250,
+        "4": 250,
+        "5": 250,
+        "6": 250,
+        "7": 250,
+        "8": 250,
+        "9": 250,
+        "10": 250,
+        "11": 250,
+        "12": 250
+      },
+      "total": 3000
+    },
+    {
+      "id": 29,
+      "name": "মোঃ হেলাল মাদবর",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100,
+        "12": 100
+      },
+      "total": 1200
+    },
+    {
+      "id": 30,
+      "name": "শাওন বেপারী",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "7": 0
+      },
+      "total": 600
+    },
+    {
+      "id": 31,
+      "name": "শওকত বেপারী",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 32,
+      "name": "ইয়ামিন বেপারী",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 34,
+      "name": "রিয়াজ বয়াতি",
+      "designation": "",
+      "monthlyPledge": 200,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 35,
+      "name": "বাবুল মাদবর",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100
+      },
+      "total": 1000
+    },
+    {
+      "id": 36,
+      "name": "সুজন সরদার",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100,
+        "12": 100
+      },
+      "total": 1200
+    },
+    {
+      "id": 37,
+      "name": "মো: এমদাত মিয়া",
+      "designation": "",
+      "monthlyPledge": 250,
+      "months": {
+        "1": 250,
+        "2": 250,
+        "3": 250,
+        "4": 250,
+        "5": 250,
+        "6": 250,
+        "7": 250,
+        "8": 250,
+        "9": 250,
+        "10": 250,
+        "11": 250,
+        "12": 250
+      },
+      "total": 3000
+    },
+    {
+      "id": 38,
+      "name": "নাজির আখন",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100
+      },
+      "total": 100
+    },
+    {
+      "id": 39,
+      "name": "সুমন বেপারী",
+      "designation": "",
+      "monthlyPledge": 0,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 40,
+      "name": "ইসমাইল বেপারী",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100
+      },
+      "total": 1000
+    },
+    {
+      "id": 41,
+      "name": "সবুজ সিকদার",
+      "designation": "",
+      "monthlyPledge": 300,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 42,
+      "name": "তুষার ছৈয়াল",
+      "designation": "",
+      "monthlyPledge": 0,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 43,
+      "name": "ইয়ামিন সিকদার",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100
+      },
+      "total": 500
+    },
+    {
+      "id": 44,
+      "name": "মোঃ রাশেদ মাদবর",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {},
+      "total": 0
+    },
+    {
+      "id": 45,
+      "name": "সিয়াম ইসলাম জিহাদ",
+      "designation": "",
+      "monthlyPledge": 500,
+      "months": {
+        "6": 500
+      },
+      "total": 500
+    },
+    {
+      "id": 46,
+      "name": "রাশেদ সরদার",
+      "designation": "",
+      "monthlyPledge": 100,
+      "months": {
+        "1": 100,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 100,
+        "7": 100,
+        "8": 100,
+        "9": 100,
+        "10": 100,
+        "11": 100,
+        "12": 100
+      },
+      "total": 1200
+    },
+    {
+      "id": 47,
+      "name": "আব্দুল্লাহ ইয়ামিন",
+      "designation": "",
+      "monthlyPledge": 0,
+      "months": {},
+      "total": 0
+    }
+  ],
+  "bloodGroupCounts": {
+    "A+": 4,
+    "O+": 8,
+    "B+": 3
+  },
+  "donorRequests": [],
+  "messages": []
+}
